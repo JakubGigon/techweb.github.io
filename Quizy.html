@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="pl" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Quizy HTML i CSS">
+  <title data-i18n-title="quizy.metaTitle">JGschools | Quizy</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header sticky-top">
+    <nav class="navbar navbar-expand-lg container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+        <img src="logo.svg" alt="Logo JGschools" width="46">
+        <span>JGschools</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html" data-i18n="nav.home">Główna</a></li>
+          <li class="nav-item"><a class="nav-link" href="Kursy.html" data-i18n="nav.courses">Kursy</a></li>
+          <li class="nav-item"><a class="nav-link" href="Html.html" data-i18n="nav.html">HTML</a></li>
+          <li class="nav-item"><a class="nav-link" href="Css.html" data-i18n="nav.css">CSS</a></li>
+          <li class="nav-item"><a class="nav-link active" href="Quizy.html" data-i18n="nav.quizzes">Quizy</a></li>
+          <li class="nav-item"><a class="nav-link" href="Konto.html" data-i18n="nav.account">Konto</a></li>
+        </ul>
+        <div class="controls ms-lg-3">
+          <button id="langBtn" class="btn btn-outline-secondary btn-sm" type="button">EN</button>
+          <button id="themeBtn" class="btn btn-success btn-sm" type="button" data-i18n="theme.dark">Ciemny</button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container page">
+    <h1 data-i18n="quizy.title">Quizy</h1>
+    <p class="lead" data-i18n="quizy.lead">Wybierz quiz i sprawdź swoją wiedzę. Wynik pojawi się od razu po zakończeniu testu.</p>
+
+    <section class="row g-4">
+      <article class="col-md-6">
+        <div class="course-card">
+          <h2 data-i18n="quizy.html.title">Quiz HTML</h2>
+          <p data-i18n="quizy.html.desc">Pytania o strukturę dokumentu, znaczniki i semantykę.</p>
+          <a class="btn btn-success" href="Qhtml.html" data-i18n="quizy.start">Rozpocznij</a>
+        </div>
+      </article>
+      <article class="col-md-6">
+        <div class="course-card">
+          <h2 data-i18n="quizy.css.title">Quiz CSS</h2>
+          <p data-i18n="quizy.css.desc">Pytania o selektory, stylowanie i responsywność.</p>
+          <a class="btn btn-success" href="Qcss.html" data-i18n="quizy.start">Rozpocznij</a>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container d-md-flex justify-content-between">
+      <p>© 2026 JGschools. Autor: Jakub Gigoń 104496.</p>
+      <p>kontakt@jgschools.pl</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

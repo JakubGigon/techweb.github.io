@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="pl" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="JGschools - edukacyjny portal do nauki HTML, CSS i technologii webowych.">
+  <title data-i18n-title="home.metaTitle">JGschools | Strona główna</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header sticky-top">
+  <nav class="navbar navbar-expand-lg container" aria-label="Główne menu">
+    <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+      <img src="logo.svg" alt="Logo JGschools" width="46" height="46">
+      <span>JGschools</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Otwórz menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link active" href="index.html" data-i18n="nav.home">Główna</a></li>
+        <li class="nav-item"><a class="nav-link" href="Kursy.html" data-i18n="nav.courses">Kursy</a></li>
+          <li class="nav-item"><a class="nav-link" href="Html.html" data-i18n="nav.html">HTML</a></li>
+          <li class="nav-item"><a class="nav-link" href="Css.html" data-i18n="nav.css">CSS</a></li>
+        <li class="nav-item"><a class="nav-link" href="Quizy.html" data-i18n="nav.quizzes">Quizy</a></li>
+        <li class="nav-item"><a class="nav-link" href="Konto.html" data-i18n="nav.account">Konto</a></li>
+      </ul>
+      <div class="controls ms-lg-3">
+        <button id="langBtn" class="btn btn-outline-secondary btn-sm" type="button">EN</button>
+        <button id="themeBtn" class="btn btn-success btn-sm" type="button" data-i18n="theme.dark">Ciemny</button>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="container hero-grid">
+      <article class="hero-text">
+        <p class="eyebrow" data-i18n="home.eyebrow">Nauka technologii webowych</p>
+        <h1 data-i18n="home.title">Ucz się HTML i CSS krok po kroku</h1>
+        <p data-i18n="home.desc">JGschools to platforma edukacyjna wzorowana na W3Schools: krótkie lekcje, przykłady kodu, quizy i materiały uporządkowane według poziomu trudności.</p>
+        <div class="hero-actions">
+          <a href="Kursy.html" class="btn btn-success btn-lg" data-i18n="home.start">Rozpocznij naukę</a>
+          <a href="Quizy.html" class="btn btn-outline-success btn-lg" data-i18n="home.quiz">Sprawdź się</a>
+        </div>
+      </article>
+      <aside class="hero-card" aria-label="Grafika związana z programowaniem">
+        <img src="programming.svg" alt="Ilustracja laptopa z kodem HTML i CSS" class="img-fluid">
+      </aside>
+    </div>
+  </section>
+
+  <section class="container search-section" aria-labelledby="searchTitle">
+    <h2 id="searchTitle" data-i18n="search.title">Wyszukaj materiał</h2>
+    <div class="search-box">
+      <label for="courseSearch" class="visually-hidden">Wyszukiwarka kursów</label>
+      <input id="courseSearch" class="form-control form-control-lg" type="search" placeholder="Wpisz: HTML, CSS, formularze, selektory..." data-i18n-placeholder="search.placeholder">
+    </div>
+    <div id="searchResults" class="search-results" aria-live="polite"></div>
+  </section>
+
+  <section class="container py-5" aria-labelledby="featuredTitle">
+    <h2 id="featuredTitle" data-i18n="home.featured">Polecane kursy</h2>
+    <div class="row g-4 mt-1">
+      <article class="col-md-4"><div class="course-card h-100"><span class="badge text-bg-success" data-i18n="home.featured.html.badge">HTML</span><h3 data-i18n="home.featured.html.title">Podstawy HTML5</h3><p data-i18n="home.featured.html.desc">Naucz się struktury strony, nagłówków, list, linków i semantycznych znaczników.</p><a href="Html.html" data-i18n="home.featured.html.link">Przejdź do lekcji</a></div></article>
+      <article class="col-md-4"><div class="course-card h-100"><span class="badge text-bg-primary" data-i18n="home.featured.css.badge">CSS</span><h3 data-i18n="home.featured.css.title">Stylowanie CSS3</h3><p data-i18n="home.featured.css.desc">Poznaj selektory, kolory, układ Flexbox, responsywność i dobre praktyki UX.</p><a href="Css.html" data-i18n="home.featured.css.link">Przejdź do lekcji</a></div></article>
+      <article class="col-md-4"><div class="course-card h-100"><span class="badge text-bg-warning" data-i18n="home.featured.quiz.badge">Quiz</span><h3 data-i18n="home.featured.quiz.title">Quiz HTML i CSS</h3><p data-i18n="home.featured.quiz.desc">Sprawdź wiedzę w krótkich testach z automatycznym wynikiem.</p><a href="Quizy.html" data-i18n="home.featured.quiz.link">Rozwiąż quiz</a></div></article>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container d-md-flex justify-content-between align-items-center">
+    <p>© 2026 JGschools. Autor: Jakub Gigoń 104496, ETI II rok.</p>
+    <p>Kontakt: kontakt@jgschools.pl</p>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</html>
